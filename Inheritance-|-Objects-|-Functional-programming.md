@@ -1,4 +1,6 @@
-inheritance
-ydkjs - objects
-eloquent js - functional programming
-functional programming in js - fcc
+# Inheritance 
+JavaScript is one of the most expressive programming languages ever created. One of its best features is the ability to create and inherit from objects without classes and class inheritance.
+
+#  Objects 
+
+#  Functional programming
