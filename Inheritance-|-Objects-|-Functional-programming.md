@@ -32,4 +32,44 @@ You can also iterate over the values in data structures (arrays, objects, etc) u
 
 #  Functional programming
 [ Eloquent JavaScript ch6](https://eloquentjavascript.net/1st_edition/chapter6.html)
+
+Functions that operate on other functions are called higher-order functions. By operating on functions, they can talk about actions on a whole new level. The makeAddFunction function from chapter 3 is also a higher-order function. Instead of taking a function value as an argument, it produces a new function.
+
+¶Higher-order functions can be used to generalise many algorithms that regular functions can not easily describe. When you have a repertoire of these functions at your disposal, it can help you think about your code in a clearer way: Instead of a messy set of variables and loops, you can decompose algorithms into a combination of a few fundamental algorithms, which are invoked by name, and do not have to be typed out again and again.
+
+
 [Functional Programming In JavaScript — With Practical Examples (Part 1)](https://www.freecodecamp.org/news/functional-programming-in-js-with-practical-examples-part-1-87c2b0dbc276/)
+
+### The FP Challenges:
+If everything can be done by composing a set of functions..
+
+* How can we handle if-else condition? (Hint: “Either” Monad)
+* How can we handle Null Exceptions (Hint: “Maybe” Monad)?
+* How to ensure functions are truly “reusable” and can be reused anywhere, (Hint: Pure functions, referential transparency)?
+* How to ensure the data we pass to it is unchanged so that we can reuse the data elsewhere(Hint: Pure functions, immutability)?
+* If a function is taking multiple values but chaining can only pass a single value, how can we still make it part of a chain (Hint: “currying” and “higher-order functions”)?
+* and more..<add your question here>.
+
+### The FP Solution:
+In order to deal with all these challenges, fully Functional Programming languages like Haskell provides various tools and concepts from mathematics like “Monads”, “Functors” and so on out-of-the-box.
+
+While JavaScript doesn’t provide many of the tools out-of-the-box, thankfully it has enough FP features that allows people to write libraries.
+
+What Libraries Should I Use?
+Libraries like lodash-fp, ramdajs, only enable you to start writing in FP style. But they don’t provide functions to use key mathematical concepts like Monads, Functors, Foldables to actually solve real-world problems.
+
+So, in addition to them you’ll have to use one of the libraries that follow fantasy-land spec. Some such libraries are: monet.js, barely-functional, folktalejs, ramda-fantasy (based on Ramda), immutable-ext (based on ImmutableJS), Fluture and more.
+
+#### Functors
+Any class(or construction function) or a datatype that stores a value and implements “map” method is called a “Functor”.
+
+For example: An Array is a “Functor”. Because an Array can store values and has “map” method that allows us to map a function to the values it’s storing.
+
+#### Monads
+Monads are also Functors, i.e. they have “map” method but implements more methods than just “map”. 
+In JS, Monads are classes or constructor functions that store some data and implements “map”, “ap”, “of” and “chain” methods that do something with the stored data as per spec.
+* “Maybe” Monad
+A “Maybe” Monad is a class that implements Monad spec. But the special thing about Monad is that it takes care of “null” or “undefined” values.
+
+* Either Monad
+Either Monads are great for dealing with multiple functions when they all can potentially throw error and want to quit immediately after an error so that we can pin-point where the error occurred.
