@@ -1,2 +1,2 @@
 * [Reading 00](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Be-focused!)
-* [Reading 01](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/TDD)
+* [Reading 01](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/NODE-MODULE-%7C-TDD-%7C-TravisCI)
