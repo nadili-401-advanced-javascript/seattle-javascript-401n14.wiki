@@ -1,3 +1,3 @@
 * [Reading 00: Be focused](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Be-focused!)
 * [Reading 01: Node module | TDD | TravisCI](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/NODE-MODULE-%7C-TDD-%7C-TravisCI)
-* [Reading 02: Inheritance | Objects | Functional programming]()
+* [Reading 02: Inheritance | Objects | Functional programming](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Inheritance-%7C-Objects-%7C-Functional-programming)
