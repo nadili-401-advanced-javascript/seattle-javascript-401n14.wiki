@@ -5,6 +5,7 @@ Before a module's code is executed, Node.js will wrap it with a function wrapper
 > `(function(exports, require, module, __filename, __dirname) {`
 > `// Module code actually lives in here`
 > `});`
+
 By doing this, Node.js achieves a few things:
 
 * It keeps top-level variables (defined with var, const or let) scoped to the module rather than the global object.
