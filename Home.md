@@ -1,3 +1,2 @@
-Welcome to the nadya's-javascript-401n14 wiki!
-
-#Test
+* [Reading 00](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Be-focused!)
+* [Reading 01](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/TDD)
