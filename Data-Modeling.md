@@ -1,5 +1,4 @@
-## Read
-[data modeling](https://www.guru99.com/data-modelling-conceptual-logical.html)
+## [data modeling](https://www.guru99.com/data-modelling-conceptual-logical.html)
 * Data modeling is the process of developing data model for the data to be stored in a Database.
 * Data Models ensure consistency in naming conventions, default values, semantics, security while ensuring quality of the data.
 * Data Model structure helps to define the relational tables, primary and foreign keys and stored procedures.
@@ -10,7 +9,7 @@
 * The main goal of a designing data model is to make certain that data objects offered by the functional team are represented accurately.
 * The biggest drawback is that even smaller change made in structure require modification in the entire application.
 
-[what is data modeling](https://www.dataversity.net/what-is-data-modeling/)
+## [what is data modeling](https://www.dataversity.net/what-is-data-modeling/)
 
 #### What is Data Modeling?
 Data Modeling refers to the practice of documenting software and business system design. The “modeling” of these various systems and processes often involves the use of diagrams, symbols, and textual references to represent the way the data flows through a software application or the Data Architecturewithin an enterprise. Data Modeling also includes practices such as business process modeling which deals with larger conceptual business process and decision making flows of entire organizations.
