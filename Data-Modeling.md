@@ -12,7 +12,7 @@
 
 [what is data modeling](https://www.dataversity.net/what-is-data-modeling/)
 
-Homepage>Education Resources For Use & Management of Data>What is...?>What is Data Modeling?
+# What is Data Modeling?
 What is Data Modeling?
 By Michelle Knight on November 27, 2017
 TwitterFacebookLinkedIn
