@@ -3,6 +3,7 @@
 * [Reading 02: Inheritance | Objects | Functional programming](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Inheritance-%7C-Objects-%7C-Functional-programming)
 * [Reading 03: Async](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Async)
 * [Reading 04: Data Modeling](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Data-Modeling)
+* [Reading:-Linked-Lists](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Reading:-Linked-Lists)
 * [Reading 05: Data Modeling With NoSQL Databases](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Data-Modeling-With-NoSQL-Databases)
 * [Reading 06: HTTP and REST](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/HTTP-and-REST)
 * [Reading 07: Express](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Express)
