@@ -27,7 +27,7 @@
 * For DB types: On a high-level, we can classify SQL databases as either open-source or close-sourced from commercial vendors. NoSQL databases can be classified on the basis of way of storing data as graph databases, key-value store databases, document store databases, column store database and XML databases.
 
 
-
+## NOSQL DATA MODELING TECHNIQUES
 
 * NoSQL data modeling often starts from the application-specific queries as opposed to relational modeling:
 * * Relational modeling is typically driven by the structure of available data. The main design theme is  “What answers do I have?” 
