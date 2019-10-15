@@ -4,11 +4,11 @@
 
 Communication between a host and a client occurs, via a request/response pair. The client initiates an HTTP request message, which is serviced through a HTTP response message in return. We will look at this fundamental message-pair in the next section.
 #### Status Codes
-1xx: Informational Messages
-2xx: Successful
-3xx: Redirection
-4xx: Client Error
-5xx: Server Error
+* 1xx: Informational Messages
+* 2xx: Successful
+* 3xx: Redirection
+* 4xx: Client Error
+* 5xx: Server Error
 
 #### headers
 The status code is important and tells the client how to interpret the server response.
