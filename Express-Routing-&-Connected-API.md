@@ -14,15 +14,15 @@ A route method is derived from one of the HTTP methods, and is attached to an in
 #### Response methods
 The methods on the response object (res) in the following table can send a response to the client, and terminate the request-response cycle. If none of these methods are called from a route handler, the client request will be left hanging.
 
-** res.download()	Prompt a file to be downloaded.
-** res.end()	End the response process.
-** res.json()	Send a JSON response.
-** res.jsonp()	Send a JSON response with JSONP support.
-** res.redirect()	Redirect a request.
-** res.render()	Render a view template.
-** res.send()	Send a response of various types.
-** res.sendFile()	Send a file as an octet stream.
-** res.sendStatus()	Set the response status code and send its string representation as the response body.
+* * res.download()	Prompt a file to be downloaded.
+* * res.end()	End the response process.
+* * res.json()	Send a JSON response.
+* * res.jsonp()	Send a JSON response with JSONP support.
+* * res.redirect()	Redirect a request.
+* * res.render()	Render a view template.
+* * res.send()	Send a response of various types.
+* * res.sendFile()	Send a file as an octet stream.
+* * res.sendStatus()	Set the response status code and send its string representation as the response body.
 
 * You can create chainable route handlers for a route path by using app.route(). 
 * Use the express.Router class to create modular, mountable route handlers. A Router instance is a complete middleware and routing system; for this reason, it is often referred to as a “mini-app”. 
