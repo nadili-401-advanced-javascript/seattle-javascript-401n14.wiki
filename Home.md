@@ -8,4 +8,5 @@
 * [Reading 06: HTTP and REST](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/HTTP-and-REST)
 * [Reading 07: Express](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Express)
 * [Reading 08: Express Routing & Connected API](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Express-Routing-&-Connected-API)
+* [Reading 09: API Server](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/API-Server)
 
