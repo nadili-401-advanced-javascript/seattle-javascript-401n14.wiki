@@ -8,9 +8,9 @@ Mongoose has 4 types of middleware: document middleware, model middleware, aggre
 
 **Document** middleware is supported for the following document functions. In document middleware functions, this refers to the document.
 
-**Query ** middleware is supported for the following Model and Query functions. In query middleware functions, this refers to the query.
+**Query** middleware is supported for the following Model and Query functions. In query middleware functions, this refers to the query.
 
-**Aggregate ** middleware is for MyModel.aggregate(). Aggregate middleware executes when you call exec() on an aggregate object. In aggregate middleware, this refers to the aggregation object.
+**Aggregate** middleware is for MyModel.aggregate(). Aggregate middleware executes when you call exec() on an aggregate object. In aggregate middleware, this refers to the aggregation object.
 
 **Model** middleware is supported for the following model functions. In model middleware functions, this refers to the model.
 
