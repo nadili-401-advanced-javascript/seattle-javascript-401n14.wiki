@@ -10,4 +10,5 @@
 * [Reading 08: Express Routing & Connected API](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Express-Routing-&-Connected-API)
 * [Reading 09: API Server](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/API-Server)
 * [Readings: Stacks and Queues](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Stacks-and-Queues)
+* [Reading: Authentication](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Authentication)
 
