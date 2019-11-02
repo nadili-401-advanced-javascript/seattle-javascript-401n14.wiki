@@ -11,4 +11,5 @@
 * [Reading 09: API Server](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/API-Server)
 * [Readings: Stacks and Queues](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Stacks-and-Queues)
 * [Reading 10: Authentication](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Authentication)
+* [Reading 11: OAuth](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/OAuth)
 
