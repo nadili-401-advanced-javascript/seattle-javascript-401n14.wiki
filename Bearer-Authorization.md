@@ -1,11 +1,6 @@
 ## Read
-* [OAuth2 simplified](https://aaronparecki.com/oauth-2-simplified/)
-* [Build a Node API with OAuth](https://developer.okta.com/blog/2018/08/21/build-secure-rest-api-with-node)
-
-## Skim
-* [OAuth wiki](https://en.wikipedia.org/wiki/OAuth)
+* [intro to jwt](https://jwt.io/introduction/)
+* [are jwts secure?](https://stackoverflow.com/questions/27301557/if-you-can-decode-jwt-how-are-they-secure)
 
 ## Bookmark
-* [google OAuth2 docs](https://developers.google.com/identity/protocols/OAuth2)
-* [google openid docs](https://developers.google.com/identity/protocols/OpenIDConnect)
-* [google OAuth server side](https://developers.google.com/identity/protocols/OAuth2WebServer)
+* [jsonwebtoken docs](https://www.npmjs.com/package/jsonwebtoken)
