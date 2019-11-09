@@ -13,4 +13,5 @@
 * [Reading 10: Authentication](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Authentication)
 * [Reading 11: OAuth](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/OAuth)
 * [Reading 12: Bearer Authorization](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Bearer-Authorization)
+* [Reading 13: Access Control (ACL)](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Access-Control-(ACL))
 
