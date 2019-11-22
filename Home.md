@@ -24,4 +24,5 @@
 # Part II 
 * [Reading 18: Component-Based-UI](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Component-Based-UI)
 * [Reading 19: React Testing and Deployment](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/React-Testing-and-Deployment)
+* [Reading 20: Props and State](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Props-and-State)
 
