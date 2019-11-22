@@ -27,4 +27,5 @@
 * [Reading 20: Props and State](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Props-and-State)
 * [Reading 21: Routing and Component Composition](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Routing-and-Component-Composition)
 * [Reading 22: Hooks-API](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Hooks-API)
+* [Reading 23: Custom Hooks: Sockets and Fetch](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Custom-Hooks:-Sockets-and-Fetch)
 
