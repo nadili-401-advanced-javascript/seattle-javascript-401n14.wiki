@@ -1,12 +1,12 @@
 ## Read
 * [static rendering - enzyme](https://airbnb.io/enzyme/docs/api/shallow.html)
-## Shallow Rendering API
 * [shallow mounting - enzyme](https://airbnb.io/enzyme/docs/api/render.html)
 * [full mounting - enzyme](https://airbnb.io/enzyme/docs/api/mount.html)
 * [snapshot testing](https://jestjs.io/docs/en/snapshot-testing)
 * [deploying react apps to aws cloudfront](https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e)
 * [ci in react/aws](https://medium.freecodecamp.org/how-to-continuously-deploy-a-static-website-in-style-using-github-and-aws-3df7ecb58d9c)
 
+## Shallow Rendering API
 Shallow rendering is useful to constrain yourself to testing a component as a unit, and to ensure that your tests aren't indirectly asserting on behavior of child components.
 
 ## Static Rendering API
