@@ -15,8 +15,9 @@
 ## Functional vs Class-Components in React
 The simplest way to define a component in React is to write a JavaScript function. It’s just a function which accepts props and returns a React element. But you can also use the ES6 class syntax to write components.
 
-With the React 16.8 Hooks update you can now use the useState hook to use state in your functional components. 
-with the React 16.8 Hooks update you can now use the useEffect hook to use lifecycle events in your functional components.
+- With the React 16.8 Hooks update you can now use the useState hook to use state in your functional components. 
+- with the React 16.8 Hooks update you can now use the useEffect hook to use lifecycle events in your functional components.
+
 * Functional component are much easier to read and test because they are plain JavaScript functions without state or lifecycle-hooks
 * You end up with less code
 * They help you to use best practices. It will get easier to separate container and presentational components because you need to think more about your component’s state if you don’t have access to setState() in your component
