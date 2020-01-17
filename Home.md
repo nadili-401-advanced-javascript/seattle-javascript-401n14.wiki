@@ -31,3 +31,4 @@
 * [Reading 23: Custom Hooks: Sockets and Fetch](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Custom-Hooks:-Sockets-and-Fetch)
 * [Reading 24: Context API](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Context-API)
 * [Reading 25: `<Login />` and `<Auth />`](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/%60-Login---%60-and-%60-Auth---%60)
+* [Reading 26: Application State](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Application-State)
