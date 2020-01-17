@@ -1,0 +1,4 @@
+* [Intro to Hash Tables](https://codefellows.github.io/seattle-javascript-401n14/curriculum/data-structures-and-algorithms/cc-26/resources/Hashtables.html)
+* [Watch what is a hash table?](https://youtu.be/MfhjkfocRR0)
+* [Read basics of hash tables](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/) 
+* [Skim hash table wiki](https://en.wikipedia.org/wiki/Hash_table) 
