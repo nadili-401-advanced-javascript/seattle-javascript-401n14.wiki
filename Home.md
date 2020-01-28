@@ -35,3 +35,4 @@
 * [Reading: Hash Tables](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Read:-DSA-05)
 * [Reading 27: Dynamic Forms](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Dynamic-Forms)
 * [Reading 28: Remote APIs](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Remote-APIs)
+* [Reading 29: Combined Reducers, Drag-and-Drop](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Combined-Reducers,-Drag-and-Drop)
