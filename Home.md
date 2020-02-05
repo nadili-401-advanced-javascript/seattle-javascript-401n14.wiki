@@ -37,3 +37,4 @@
 * [Reading 28: Remote APIs](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Remote-APIs)
 * [Reading 29: Combined Reducers, Drag-and-Drop](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Combined-Reducers,-Drag-and-Drop)
 * [Reading 30: React-Native](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/React-Native)
+* [Reading 31: React-Native: Advanced)](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/React-Native---Advanced)
