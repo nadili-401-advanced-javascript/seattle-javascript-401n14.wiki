@@ -38,3 +38,4 @@
 * [Reading 29: Combined Reducers, Drag-and-Drop](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Combined-Reducers,-Drag-and-Drop)
 * [Reading 30: React-Native](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/React-Native)
 * [Reading 31: React-Native: Advanced](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/React-Native---Advanced)
+* [Reading 32: Next and Gatsby](https://github.com/nadili-401-advanced-javascript/seattle-javascript-401n14/wiki/Next-and-Gatsby)
