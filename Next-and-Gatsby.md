@@ -1,5 +1,5 @@
 ## Read
-* [CRA vs Gatsby vs Next]([CRA vs Gatsby vs Next](https://coffeencoding.com/cra-vs-next-js-vs-gatsby/)
+* [CRA vs Gatsby vs Next](https://coffeencoding.com/cra-vs-next-js-vs-gatsby/)
 * [Gatsby vs Next](https://blog.jakoblind.no/gatsby-vs-next/)
 
 ## Tutorials
